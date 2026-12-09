@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 session_start();
 if(isset($_POST['location_id'])) {
     require_once __DIR__ . '/../includes/db_connect.php';

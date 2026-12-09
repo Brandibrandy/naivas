@@ -25,7 +25,7 @@ function render_flash_notification()
     $label = $type === 'success' ? 'Success' : 'Error';
     ?>
     <div class="notification-stack">
-        <div class="toast-notification toast-<?= $type ?>" role="<?= $type === 'success' ? 'status' : 'alert' ?>" aria-live="<?= $type === 'success' ? 'polite' : 'assertive' ?>" data-duration="6500">
+        <div class="toast-notification toast-<?= $type ?>" role="<?= $type === 'success' ? 'status' : 'alert' ?>" aria-live="<?= $type === 'success' ? 'polite' : 'assertive' ?>" data-duration="4000">
             <i class="fas <?= $icon ?>" aria-hidden="true"></i>
             <div class="toast-copy">
                 <strong><?= $label ?></strong>

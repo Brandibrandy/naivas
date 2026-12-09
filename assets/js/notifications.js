@@ -16,7 +16,7 @@
 
     function initializeToast(toast) {
         const closeButton = toast.querySelector('.toast-close');
-        const duration = Number(toast.dataset.duration) || 6500;
+        const duration = Number(toast.dataset.duration) || 4000;
         let remaining = duration;
         let timer;
         let startedAt;
@@ -76,7 +76,7 @@
         toast.className = 'toast-notification toast-' + (type === 'success' ? 'success' : 'error');
         toast.setAttribute('role', type === 'success' ? 'status' : 'alert');
         toast.setAttribute('aria-live', type === 'success' ? 'polite' : 'assertive');
-        toast.dataset.duration = String(duration || 6500);
+        toast.dataset.duration = String(duration || 4000);
 
         const iconElement = document.createElement('i');
         iconElement.className = 'fas ' + icon;
