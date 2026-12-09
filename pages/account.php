@@ -43,7 +43,7 @@ include __DIR__ . '/../includes/header.php';
     </section>
 </main>
 <script src="/supermarket_project/assets/js/main.js"></script>
-<script src="/supermarket_project/assets/js/cart.js"></script>
+<script src="/supermarket_project/assets/js/cart.js?v=<?= filemtime(__DIR__ . '/../assets/js/cart.js') ?>"></script>
 <?php include __DIR__ . '/../includes/footer.php'; ?>
 </body>
 </html>

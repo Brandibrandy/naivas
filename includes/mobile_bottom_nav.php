@@ -1,6 +1,6 @@
 ﻿<nav class="mobile-bottom-nav">
     <a href="/supermarket_project/index.php" class="nav-item active"><i class="fas fa-home"></i><span>Home</span></a>
-    <div class="nav-item" onclick="openModal('categoryMobileModal')"><i class="fas fa-list-ul"></i><span>Categories</span></div>
+    <a href="/supermarket_project/pages/category.php" class="nav-item"><i class="fas fa-list-ul"></i><span>Categories</span></a>
     <a href="#" class="nav-item"><i class="fas fa-tags"></i><span>Promos</span></a>
     <div class="nav-item mobile-cart-trigger" onclick="openModal('cartDrawer')">
         <span class="mobile-cart-icon">

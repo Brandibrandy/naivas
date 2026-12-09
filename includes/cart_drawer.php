@@ -1,7 +1,10 @@
 ﻿<div id="cartDrawer" class="cart-drawer">
     <div class="cart-header">
         <h3>Your Cart</h3>
-        <span class="close" onclick="closeModal('cartDrawer')">&times;</span>
+        <div class="cart-header-actions">
+            <button type="button" class="cart-clear-all" id="clearCartButton" onclick="clearCart()" hidden>Clear all</button>
+            <button type="button" class="close" aria-label="Close cart" onclick="closeModal('cartDrawer')">&times;</button>
+        </div>
     </div>
     <div class="cart-items" id="cartItemsContainer">
         <p class="cart-empty-message">Your cart is empty.</p>
