@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 if (session_status() === PHP_SESSION_NONE) { session_start(); }
 require_once __DIR__ . '/db_connect.php';
 $current_location_name = $_SESSION['location_name'] ?? 'Select Location';
@@ -105,8 +105,22 @@ $categoryMenuUrl = static function ($slug, $subcategory = null, $promo = false) 
     <link rel="stylesheet" href="/supermarket_project/assets/css/style.css?v=<?= filemtime(__DIR__ . '/../assets/css/style.css') ?>">
     <script defer src="/supermarket_project/assets/js/notifications.js?v=<?= filemtime(__DIR__ . '/../assets/js/notifications.js') ?>"></script>
     <script defer src="/supermarket_project/assets/js/category-menu.js?v=<?= filemtime(__DIR__ . '/../assets/js/category-menu.js') ?>"></script>
+    <script defer src="/supermarket_project/assets/js/header-banner.js?v=<?= filemtime(__DIR__ . '/../assets/js/header-banner.js') ?>"></script>
 </head>
 <body>
+<aside class="delivery-announcement" id="deliveryAnnouncement" aria-label="Delivery announcement">
+    <a class="announcement-brand" href="/supermarket_project/index.php">
+        <span class="announcement-brand-mark"><i class="fas fa-basket-shopping" aria-hidden="true"></i></span>
+        <span>Naivas <strong>Online</strong></span>
+    </a>
+    <p class="announcement-message">
+        <i class="fas fa-bolt" aria-hidden="true"></i>
+        <span>Need it now, soon, or later? Choose <strong>60 or 90-minute</strong> delivery, or schedule a time that suits you.</span>
+    </p>
+    <button class="announcement-close" id="closeDeliveryAnnouncement" type="button" aria-label="Dismiss delivery announcement" title="Dismiss announcement">
+        <i class="fas fa-xmark" aria-hidden="true"></i>
+    </button>
+</aside>
 <header class="sticky-header">
     <div class="header-container">
         <a href="/supermarket_project/index.php" class="logo">
@@ -198,6 +212,7 @@ $categoryMenuUrl = static function ($slug, $subcategory = null, $promo = false) 
                 <small>You are shopping at</small>
                 <span id="headerLocationName"><?= htmlspecialchars($current_location_name) ?></span>
             </div>
+            <span class="location-bell" aria-hidden="true"><i class="fas fa-bell"></i></span>
             <i class="fas fa-chevron-down location-chevron" aria-hidden="true"></i>
         </button>
         <div class="user-actions">

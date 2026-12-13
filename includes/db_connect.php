@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 // includes/db_connect.php
 $host = 'localhost';
 $dbname = 'naivas_db';

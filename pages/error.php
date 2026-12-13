@@ -28,5 +28,6 @@ http_response_code($code);
     <p><?= htmlspecialchars($message) ?></p>
     <a class="error-home" href="/supermarket_project/">Back to Naivas</a>
 </main>
+<?php include __DIR__ . '/../includes/back_to_top.php'; ?>
 </body>
 </html>

@@ -156,5 +156,6 @@ function togglePassword(button, inputId) {
     icon.className = show ? 'fa-regular fa-eye-slash' : 'fa-regular fa-eye';
 }
 </script>
+<?php include __DIR__ . '/../includes/back_to_top.php'; ?>
 </body>
 </html>

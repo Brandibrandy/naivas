@@ -1,7 +1,5 @@
 <footer class="site-footer">
-    <button class="back-to-top" type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-        Back to Top
-    </button>
+    <?php include __DIR__ . '/back_to_top.php'; ?>
 
     <div class="footer-links">
         <div class="footer-column footer-contact">
